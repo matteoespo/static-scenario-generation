@@ -1,0 +1,27 @@
+# Ignore Python virtual environments
+scripts_env/
+.scripts_env/
+env/
+.env/
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore Python cache files
+__pycache__/
+*.py[cod]
+
+# Ignore other common files
+*.log
+*.sqlite3
+.DS_Store
+
+# Ignore vscode settings
+.vscode/
+
+# Ignore data and results folders to prevent large files from being committed
+data/
+weights/
+results/
+detected_edge/
+logs/
